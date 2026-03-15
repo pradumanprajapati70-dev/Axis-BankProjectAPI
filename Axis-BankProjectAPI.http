@@ -1,0 +1,6 @@
+@Axis_BankProjectAPI_HostAddress = http://localhost:5110
+
+GET {{Axis_BankProjectAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
