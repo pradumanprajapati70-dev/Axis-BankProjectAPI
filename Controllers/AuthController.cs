@@ -23,6 +23,23 @@ public class AuthController : ControllerBase
         _context = context;
     }
 
+    [HttpGet("users")]
+    [AllowAnonymous]
+    public async Task<IActionResult> GetUsers()
+    {
+        var users = await _context.Users
+            .Select(x => new LoginUser
+            {
+                Id = x.Id,
+                Name = x.Name,
+                Email = x.Email,
+                Role = x.Role
+            })
+            .ToListAsync();
+
+        return Ok(users);
+    }
+
     [HttpPost("login")]
     public async Task<IActionResult> Login([FromBody] LoginRequest request)
     {

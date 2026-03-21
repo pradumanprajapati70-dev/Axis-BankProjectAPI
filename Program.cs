@@ -8,6 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
+var angularUiOrigin = builder.Configuration["Frontend:AngularUiUrl"] ?? "http://localhost:4200";
+
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
     ?? throw new InvalidOperationException("Connection string 'DefaultConnection' is missing.");
 
@@ -24,7 +26,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowFrontend", policy =>
     {
         policy
-            .AllowAnyOrigin()
+            .WithOrigins(angularUiOrigin)
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
