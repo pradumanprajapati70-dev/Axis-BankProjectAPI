@@ -27,7 +27,6 @@ D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\staticwebassets.build.js
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\staticwebassets.development.json
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\Axis-Ban.5ADA637B.Up2Date
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\Axis-BankProjectAPI.dll
 D:\AxisBankProject\Axis-BankProjectAPI\obj\Debug\net8.0\refint\Axis-BankProjectAPI.dll

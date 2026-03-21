@@ -22,6 +22,8 @@ public class ApplicationDbContext : DbContext
             entity.Property(x => x.Email).IsRequired().HasMaxLength(150);
             entity.Property(x => x.Password).IsRequired().HasMaxLength(100);
             entity.Property(x => x.Role).IsRequired().HasMaxLength(50);
+            entity.Property(x => x.ProfileImageBase64).HasColumnType("nvarchar(max)");
+            entity.Property(x => x.ProfileImageContentType).HasMaxLength(100);
             entity.HasIndex(x => new { x.Email, x.Role }).IsUnique();
 
             entity.HasData(

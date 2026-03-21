@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Axis-BankProjectAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

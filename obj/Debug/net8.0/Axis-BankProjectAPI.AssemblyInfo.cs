@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Axis-BankProjectAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a59d7dc0ef22699a4757f31e20a46d095e91b6a9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2af68d41e86d970990d5a8c91528a905affcbe79")]
 [assembly: System.Reflection.AssemblyProductAttribute("Axis-BankProjectAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Axis-BankProjectAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
